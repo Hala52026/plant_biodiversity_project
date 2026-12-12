@@ -1,0 +1,11 @@
+Species,Site,Temperature,Rainfall,Height,Leaf_area,Biomass
+Wheat,Site_A,22,450,65,18,12.5
+Wheat,Site_B,25,380,58,15,10.2
+Barley,Site_A,20,470,55,16,11.8
+Barley,Site_B,27,350,48,12,8.5
+Oat,Site_A,21,490,60,20,13.2
+Oat,Site_B,24,400,53,17,10.9
+Wheat,Site_A,23,440,67,19,13.1
+Barley,Site_B,26,360,50,14,9.2
+Oat,Site_A,19,510,62,21,14.0
+Wheat,Site_B,28,330,52,13,9.8
